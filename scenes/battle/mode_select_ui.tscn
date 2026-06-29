@@ -1,0 +1,88 @@
+[gd_scene load_steps=2 format=3 uid="uid://mode_select_001"]
+
+[ext_resource type="Script" path="res://scenes/battle/mode_select_ui.gd" id="1_mode"]
+
+[node name="ModeSelectUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mode")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 440.0
+offset_top = 135.0
+offset_right = 840.0
+offset_bottom = 535.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 15.0
+offset_right = 380.0
+offset_bottom = 335.0
+
+[node name="TitleLabel" type="Label" parent="Panel/VBoxContainer"]
+layout_mode = 2
+text = "Battle Setup"
+horizontal_alignment = 1
+
+[node name="Spacer1" type="Control" parent="Panel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="SetupContainer" type="VBoxContainer" parent="Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="SetupLabel" type="Label" parent="Panel/VBoxContainer/SetupContainer"]
+layout_mode = 2
+text = "Select Battle Type:"
+
+[node name="RandomButton" type="Button" parent="Panel/VBoxContainer/SetupContainer"]
+layout_mode = 2
+text = "Random Battle"
+
+[node name="Spacer2" type="Control" parent="Panel/VBoxContainer/SetupContainer"]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="PresetLabel" type="Label" parent="Panel/VBoxContainer/SetupContainer"]
+layout_mode = 2
+text = "Or select preset:"
+
+[node name="PresetOption" type="OptionButton" parent="Panel/VBoxContainer/SetupContainer"]
+layout_mode = 2
+
+[node name="FixedButton" type="Button" parent="Panel/VBoxContainer/SetupContainer"]
+layout_mode = 2
+text = "Fixed Battle (Preset)"
+
+[node name="ControlContainer" type="VBoxContainer" parent="Panel/VBoxContainer"]
+visible = false
+layout_mode = 2
+
+[node name="ControlLabel" type="Label" parent="Panel/VBoxContainer/ControlContainer"]
+layout_mode = 2
+text = "Select Control Mode:"
+
+[node name="ManualButton" type="Button" parent="Panel/VBoxContainer/ControlContainer"]
+layout_mode = 2
+text = "Manual (You Play)"
+
+[node name="AutoButton" type="Button" parent="Panel/VBoxContainer/ControlContainer"]
+layout_mode = 2
+text = "Auto Battle (AI vs AI)"
+
+[node name="Spacer3" type="Control" parent="Panel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 15)
+layout_mode = 2
+
+[node name="InfoLabel" type="Label" parent="Panel/VBoxContainer"]
+layout_mode = 2
+text = "Random: Enemy randomly selected
+Fixed: Select a preset matchup"
+horizontal_alignment = 1
+autowrap_mode = 2

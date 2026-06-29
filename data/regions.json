@@ -1,0 +1,56 @@
+{
+  "regions": {
+    "r1_pacifica": {
+      "id": "r1_pacifica",
+      "name_ja": "パシフィカ諸島帯",
+      "name_en": "Pacifica Archipelago",
+      "order": 1,
+      "invasion_theme_ja": "伝統の効率化",
+      "elements": ["tech", "wind"],
+      "terrain": {
+        "primary": "urban",
+        "special_tiles": [
+          {
+            "type": "neon_street",
+            "name_ja": "ネオン街",
+            "move_cost": 0.8,
+            "effect": "speed_up",
+            "effect_description_ja": "ユニットの移動速度UP"
+          },
+          {
+            "type": "shrine",
+            "name_ja": "神社",
+            "move_cost": 1.0,
+            "effect": "summon_luck_up",
+            "effect_description_ja": "召喚力UP"
+          }
+        ]
+      },
+      "castle_count": 5,
+      "spire_count": 3,
+      "map_size": {
+        "width": 80,
+        "height": 60
+      },
+      "boss_id": "boss_zenkai",
+      "officers": [
+        "off_kirisame",
+        "off_haguruma",
+        "off_yakihara",
+        "off_neongeisha"
+      ],
+      "available_monsters": [
+        "r1_neon_fox",
+        "r1_taiko_golem",
+        "r1_dragon_drone",
+        "r1_jellyfish",
+        "r1_bamboo_blade"
+      ],
+      "online_map_name_ja": "ネオン・バトルフィールド",
+      "online_special_rule": "tech属性モンスター出現率UP",
+      "bg_asset": "res://assets/maps/region1_pacifica/bg_pacifica.png",
+      "tileset_asset": "res://assets/maps/region1_pacifica/tileset_pacifica.tres",
+      "bgm_asset": "res://assets/audio/bgm/bgm_pacifica.ogg"
+    }
+  }
+}

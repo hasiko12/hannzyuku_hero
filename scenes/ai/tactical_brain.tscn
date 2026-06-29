@@ -1,0 +1,71 @@
+[gd_scene load_steps=14 format=3]
+
+[ext_resource type="Script" path="res://addons/beehave/nodes/beehave_tree.gd" id="1"]
+[ext_resource type="Script" path="res://addons/beehave/nodes/composites/selector.gd" id="2"]
+[ext_resource type="Script" path="res://addons/beehave/nodes/composites/sequence.gd" id="3"]
+[ext_resource type="Script" path="res://addons/beehave/nodes/decorators/inverter.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/ai/conditions/should_retreat.gd" id="5"]
+[ext_resource type="Script" path="res://scripts/ai/actions/return_to_home.gd" id="6"]
+[ext_resource type="Script" path="res://scripts/ai/conditions/has_nearby_enemy.gd" id="7"]
+[ext_resource type="Script" path="res://scripts/ai/conditions/can_win_fight.gd" id="8"]
+[ext_resource type="Script" path="res://scripts/ai/actions/chase_enemy.gd" id="9"]
+[ext_resource type="Script" path="res://scripts/ai/actions/evade_enemy.gd" id="10"]
+[ext_resource type="Script" path="res://scripts/ai/conditions/has_target_castle.gd" id="11"]
+[ext_resource type="Script" path="res://scripts/ai/actions/move_to_target.gd" id="12"]
+[ext_resource type="Script" path="res://scripts/ai/actions/idle_action.gd" id="13"]
+
+[node name="TacticalBrain" type="Node"]
+script = ExtResource("1")
+tick_rate = 15
+process_thread = 1
+
+[node name="RootSelector" type="Node" parent="."]
+script = ExtResource("2")
+
+[node name="RetreatSequence" type="Node" parent="RootSelector"]
+script = ExtResource("3")
+
+[node name="ShouldRetreat" type="Node" parent="RootSelector/RetreatSequence"]
+script = ExtResource("5")
+
+[node name="ReturnToHome" type="Node" parent="RootSelector/RetreatSequence"]
+script = ExtResource("6")
+
+[node name="InterceptSequence" type="Node" parent="RootSelector"]
+script = ExtResource("3")
+
+[node name="HasNearbyEnemy" type="Node" parent="RootSelector/InterceptSequence"]
+script = ExtResource("7")
+
+[node name="CanWinFight" type="Node" parent="RootSelector/InterceptSequence"]
+script = ExtResource("8")
+
+[node name="ChaseEnemy" type="Node" parent="RootSelector/InterceptSequence"]
+script = ExtResource("9")
+
+[node name="EvadeSequence" type="Node" parent="RootSelector"]
+script = ExtResource("3")
+
+[node name="HasNearbyEnemy" type="Node" parent="RootSelector/EvadeSequence"]
+script = ExtResource("7")
+
+[node name="NotCanWin" type="Node" parent="RootSelector/EvadeSequence"]
+script = ExtResource("4")
+
+[node name="CanWinFight" type="Node" parent="RootSelector/EvadeSequence/NotCanWin"]
+script = ExtResource("8")
+
+[node name="EvadeEnemy" type="Node" parent="RootSelector/EvadeSequence"]
+script = ExtResource("10")
+
+[node name="AttackSequence" type="Node" parent="RootSelector"]
+script = ExtResource("3")
+
+[node name="HasTargetCastle" type="Node" parent="RootSelector/AttackSequence"]
+script = ExtResource("11")
+
+[node name="MoveToTarget" type="Node" parent="RootSelector/AttackSequence"]
+script = ExtResource("12")
+
+[node name="IdleAction" type="Node" parent="RootSelector"]
+script = ExtResource("13")

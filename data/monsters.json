@@ -1,0 +1,94 @@
+{
+  "monsters": {
+    "r1_neon_fox": {
+      "id": "r1_neon_fox",
+      "name_ja": "ネオン狐",
+      "name_en": "Neon Fox",
+      "region_id": "r1_pacifica",
+      "rarity": "common",
+      "element": "tech",
+      "role": "attacker",
+      "stats": {
+        "power": 40,
+        "duration": 2,
+        "aoe": false
+      },
+      "effect": "素早い攻撃。敵の回避を無視",
+      "summon_pool": "normal",
+      "sprite_id": "r1_neon_fox_sprite",
+      "description_ja": "ネオンの光を纏った電脳キツネ。データの隙間を駆け抜け、回避など意味をなさない。"
+    },
+    "r1_taiko_golem": {
+      "id": "r1_taiko_golem",
+      "name_ja": "祭り太鼓ゴーレム",
+      "name_en": "Festival Taiko Golem",
+      "region_id": "r1_pacifica",
+      "rarity": "uncommon",
+      "element": "earth",
+      "role": "buffer",
+      "stats": {
+        "power": 30,
+        "duration": 3,
+        "aoe": true
+      },
+      "effect": "味方全体の攻撃力+15%",
+      "summon_pool": "normal",
+      "sprite_id": "r1_taiko_golem_sprite",
+      "description_ja": "祭りの太鼓を叩き続ける岩の巨人。そのリズムは味方の士気を高め、拳に力を宿す。"
+    },
+    "r1_dragon_drone": {
+      "id": "r1_dragon_drone",
+      "name_ja": "龍灯ドローン",
+      "name_en": "Dragon Lantern Drone",
+      "region_id": "r1_pacifica",
+      "rarity": "common",
+      "element": "fire",
+      "role": "kamikaze",
+      "stats": {
+        "power": 60,
+        "duration": 0,
+        "aoe": false
+      },
+      "effect": "自爆特攻。即時大ダメージ",
+      "summon_pool": "normal",
+      "sprite_id": "r1_dragon_drone_sprite",
+      "description_ja": "龍を模した提灯型ドローン。目標に突撃し、炎と共に散る。一撃の美学。"
+    },
+    "r1_jellyfish": {
+      "id": "r1_jellyfish",
+      "name_ja": "海霧クラゲ",
+      "name_en": "Sea Mist Jellyfish",
+      "region_id": "r1_pacifica",
+      "rarity": "common",
+      "element": "water",
+      "role": "debuffer",
+      "stats": {
+        "power": 20,
+        "duration": 3,
+        "aoe": true
+      },
+      "effect": "敵の視界を奪う（移動速度-30%）",
+      "summon_pool": "normal",
+      "sprite_id": "r1_jellyfish_sprite",
+      "description_ja": "霧のように漂う半透明のクラゲ。触手から放つ霧が敵の視界と足を奪う。"
+    },
+    "r1_bamboo_blade": {
+      "id": "r1_bamboo_blade",
+      "name_ja": "竹林ブレードマン",
+      "name_en": "Bamboo Blademan",
+      "region_id": "r1_pacifica",
+      "rarity": "uncommon",
+      "element": "wind",
+      "role": "attacker",
+      "stats": {
+        "power": 55,
+        "duration": 2,
+        "aoe": false
+      },
+      "effect": "森林地形で攻撃力2倍",
+      "summon_pool": "normal",
+      "sprite_id": "r1_bamboo_blade_sprite",
+      "description_ja": "竹林から現れる剣士。竹の刃は鋼より鋭く、森の中では無敵を誇る。"
+    }
+  }
+}

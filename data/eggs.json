@@ -1,0 +1,181 @@
+{
+  "egg_types": {
+    "normal_egg": {
+      "id": "normal_egg",
+      "name_ja": "コードエッグ",
+      "name_en": "Code Egg",
+      "description_ja": "ネクサルのコードスキャンで得られる標準的なたまご。地域のレギオンがランダムで出現する。",
+      "description_en": "A standard egg obtained from Nexal code scanning. Random regional Legions may appear.",
+      "monster_pool": "normal",
+      "rarity": 1,
+      "shop_price": 100
+    },
+
+    "fire_egg": {
+      "id": "fire_egg",
+      "name_ja": "ファイアコード",
+      "name_en": "Fire Code",
+      "description_ja": "炎属性のコードが刻まれたたまご。火力系レギオンが出やすい。",
+      "description_en": "An egg inscribed with fire-attribute code. Tends to summon firepower Legions.",
+      "monster_pool": "fire",
+      "rarity": 2,
+      "shop_price": 300
+    },
+
+    "ice_egg": {
+      "id": "ice_egg",
+      "name_ja": "アクアコード",
+      "name_en": "Aqua Code",
+      "description_ja": "水属性のコードが刻まれたたまご。水・氷系レギオンが出やすい。",
+      "description_en": "An egg inscribed with water-attribute code. Tends to summon aquatic Legions.",
+      "monster_pool": "ice",
+      "rarity": 2,
+      "shop_price": 300
+    },
+
+    "gold_egg": {
+      "id": "gold_egg",
+      "name_ja": "ゴールドコード",
+      "name_en": "Gold Code",
+      "description_ja": "金色に輝く高品質コード。レアなレギオンが出やすいが、すでに半熟状態で見つかることが多い。",
+      "description_en": "A high-quality golden code. Higher rare Legion rate, but often found already half-cooked.",
+      "monster_pool": "gold",
+      "rarity": 4,
+      "shop_price": 1000
+    },
+
+    "dark_egg": {
+      "id": "dark_egg",
+      "name_ja": "ダークコード",
+      "name_en": "Dark Code",
+      "description_ja": "闇の力が宿る禁断のコード。大当たりか大外れの両極端。ギャンブラー向け。",
+      "description_en": "A forbidden code infused with dark power. Either jackpot or disaster. For gamblers only.",
+      "monster_pool": "dark",
+      "rarity": 4,
+      "shop_price": 500
+    },
+
+    "eggman_egg": {
+      "id": "eggman_egg",
+      "name_ja": "バグコード",
+      "name_en": "Bug Code",
+      "description_ja": "バグったコード。なぜか無限に使えるが中身は常にバグモンスター。「これはこれで使える...かも？」",
+      "description_en": "A bugged code. Infinite uses but always hatches Bug Monster. 'Maybe useful in its own way...?'",
+      "monster_pool": "eggman",
+      "rarity": 1,
+      "shop_price": 10
+    }
+  },
+
+  "monster_pools": {
+    "normal": {
+      "super": [
+        {"id": "r1_bamboo_blade", "weight": 35, "name_ja": "竹林ブレードマン", "element": "wind", "power": 55},
+        {"id": "r1_taiko_golem", "weight": 35, "name_ja": "祭り太鼓ゴーレム", "element": "earth", "power": 30},
+        {"id": "r1_neon_fox_ex", "weight": 30, "name_ja": "ネオン狐・改", "element": "tech", "power": 60}
+      ],
+      "normal": [
+        {"id": "r1_neon_fox", "weight": 30, "name_ja": "ネオン狐", "element": "tech", "power": 40},
+        {"id": "r1_dragon_drone", "weight": 25, "name_ja": "龍灯ドローン", "element": "fire", "power": 60},
+        {"id": "r1_jellyfish", "weight": 30, "name_ja": "海霧クラゲ", "element": "water", "power": 20},
+        {"id": "r1_bamboo_scout", "weight": 15, "name_ja": "竹林の偵察兵", "element": "wind", "power": 30}
+      ],
+      "fail": [
+        {"id": "broken_drone", "weight": 60, "name_ja": "壊れたドローン"},
+        {"id": "eggman", "weight": 40, "name_ja": "エッグマン"}
+      ]
+    },
+
+    "fire": {
+      "super": [
+        {"id": "r1_dragon_drone_ex", "weight": 35, "name_ja": "龍灯ドローン・極", "element": "fire", "power": 90},
+        {"id": "r1_neon_fox_fire", "weight": 35, "name_ja": "炎狐ネオン", "element": "fire", "power": 65},
+        {"id": "r1_taiko_fire", "weight": 30, "name_ja": "火祭り太鼓ゴーレム", "element": "fire", "power": 50}
+      ],
+      "normal": [
+        {"id": "r1_dragon_drone", "weight": 40, "name_ja": "龍灯ドローン", "element": "fire", "power": 60},
+        {"id": "r1_neon_fox", "weight": 30, "name_ja": "ネオン狐", "element": "tech", "power": 40},
+        {"id": "r1_fire_lantern", "weight": 30, "name_ja": "提灯ファイア", "element": "fire", "power": 35}
+      ],
+      "fail": [
+        {"id": "dud_drone", "weight": 60, "name_ja": "不発ドローン"},
+        {"id": "ash_pile", "weight": 40, "name_ja": "灰の山"}
+      ]
+    },
+
+    "ice": {
+      "super": [
+        {"id": "r1_jellyfish_queen", "weight": 35, "name_ja": "海霧クラゲ・女王", "element": "water", "power": 55},
+        {"id": "r1_bamboo_frost", "weight": 35, "name_ja": "氷竹ブレードマン", "element": "wind", "power": 60},
+        {"id": "r1_mist_dragon", "weight": 30, "name_ja": "霧龍ドローン", "element": "water", "power": 70}
+      ],
+      "normal": [
+        {"id": "r1_jellyfish", "weight": 40, "name_ja": "海霧クラゲ", "element": "water", "power": 20},
+        {"id": "r1_neon_fox", "weight": 30, "name_ja": "ネオン狐", "element": "tech", "power": 40},
+        {"id": "r1_ice_code", "weight": 30, "name_ja": "アイスコード", "element": "water", "power": 25}
+      ],
+      "fail": [
+        {"id": "frozen_code", "weight": 60, "name_ja": "凍ったコード"},
+        {"id": "snowman", "weight": 40, "name_ja": "ゆきだるま"}
+      ]
+    },
+
+    "gold": {
+      "super": [
+        {"id": "r1_bamboo_blade_true", "weight": 25, "name_ja": "竹林ブレードマン・真", "element": "wind", "power": 80},
+        {"id": "r1_taiko_golem_ex", "weight": 25, "name_ja": "祭り太鼓ゴーレム・極", "element": "earth", "power": 60},
+        {"id": "r1_golden_fox", "weight": 25, "name_ja": "黄金ネオン狐", "element": "tech", "power": 75},
+        {"id": "r1_dragon_drone_gold", "weight": 25, "name_ja": "黄金龍灯ドローン", "element": "fire", "power": 85}
+      ],
+      "normal": [
+        {"id": "r1_bamboo_blade", "weight": 30, "name_ja": "竹林ブレードマン", "element": "wind", "power": 55},
+        {"id": "r1_taiko_golem", "weight": 30, "name_ja": "祭り太鼓ゴーレム", "element": "earth", "power": 30},
+        {"id": "r1_neon_fox", "weight": 20, "name_ja": "ネオン狐", "element": "tech", "power": 40},
+        {"id": "r1_dragon_drone", "weight": 20, "name_ja": "龍灯ドローン", "element": "fire", "power": 60}
+      ],
+      "fail": [
+        {"id": "gold_plated_drone", "weight": 80, "name_ja": "メッキドローン"},
+        {"id": "eggman_gold", "weight": 20, "name_ja": "ゴールドエッグマン"}
+      ]
+    },
+
+    "dark": {
+      "super": [
+        {"id": "r1_shadow_blade", "weight": 30, "name_ja": "闇竹ブレードマン", "element": "dark", "power": 70},
+        {"id": "r1_dark_taiko", "weight": 25, "name_ja": "暗黒太鼓ゴーレム", "element": "dark", "power": 55},
+        {"id": "r1_phantom_fox", "weight": 25, "name_ja": "幻影ネオン狐", "element": "dark", "power": 65},
+        {"id": "r1_doom_drone", "weight": 20, "name_ja": "終焉ドローン", "element": "dark", "power": 90}
+      ],
+      "normal": [
+        {"id": "r1_dark_fox", "weight": 30, "name_ja": "ダークネオン狐", "element": "dark", "power": 40},
+        {"id": "r1_ghost_jelly", "weight": 30, "name_ja": "ゴーストクラゲ", "element": "dark", "power": 25},
+        {"id": "r1_shadow_drone", "weight": 25, "name_ja": "影のドローン", "element": "dark", "power": 45},
+        {"id": "r1_cursed_bamboo", "weight": 15, "name_ja": "呪いの竹兵", "element": "dark", "power": 35}
+      ],
+      "fail": [
+        {"id": "cursed_code", "weight": 40, "name_ja": "のろいのコード"},
+        {"id": "void_fragment", "weight": 30, "name_ja": "虚無のかけら"},
+        {"id": "doom_eggman", "weight": 30, "name_ja": "ドゥームエッグマン"}
+      ]
+    },
+
+    "eggman": {
+      "super": [
+        {"id": "eggman_dx", "weight": 100, "name_ja": "エッグマンDX"}
+      ],
+      "normal": [
+        {"id": "eggman", "weight": 100, "name_ja": "エッグマン"}
+      ],
+      "fail": [
+        {"id": "eggman_mini", "weight": 100, "name_ja": "ミニエッグマン"}
+      ]
+    }
+  },
+
+  "freshness_probability": {
+    "3": {"super": 0.30, "normal": 0.60, "fail": 0.10},
+    "2": {"super": 0.10, "normal": 0.70, "fail": 0.20},
+    "1": {"super": 0.00, "normal": 0.50, "fail": 0.50},
+    "0": {"super": 0.00, "normal": 0.00, "fail": 1.00}
+  }
+}

@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3 uid="uid://cmd_ui_001"]
+
+[ext_resource type="Script" path="res://scenes/battle/command_ui.gd" id="1_cmd"]
+
+[node name="CommandUI" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 490.0
+offset_top = 260.0
+offset_right = 790.0
+offset_bottom = 460.0
+script = ExtResource("1_cmd")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 200.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 290.0
+offset_bottom = 190.0

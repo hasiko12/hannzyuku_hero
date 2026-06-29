@@ -1,0 +1,151 @@
+{
+  "general_base": {
+    "attack": 50,
+    "defense": 30,
+    "hp": 100,
+    "max_troops": 30,
+    "current_troops": 30,
+    "speed": 100.0,
+    "egg_luck": 0.0,
+    "summon_luck": 0.0,
+    "category": "balance",
+    "type": "balance",
+    "region_id": ""
+  },
+
+  "rio": {
+    "inherits": "general_base",
+    "attack": 50,
+    "defense": 40,
+    "hp": 100,
+    "max_troops": 30,
+    "current_troops": 30,
+    "egg_luck": 0.20,
+    "summon_luck": 0.20,
+    "category": "player",
+    "type": "balance"
+  },
+  "off_kirisame": {
+    "inherits": "general_base",
+    "attack": 60,
+    "defense": 30,
+    "hp": 100,
+    "max_troops": 25,
+    "current_troops": 25,
+    "speed": 110.0,
+    "egg_luck": 0.10,
+    "summon_luck": 0.10,
+    "category": "speed",
+    "type": "speed",
+    "region_id": "r1_pacifica"
+  },
+  "boss_zenkai": {
+    "inherits": "general_base",
+    "attack": 65,
+    "defense": 45,
+    "hp": 130,
+    "max_troops": 40,
+    "current_troops": 40,
+    "speed": 110.0,
+    "egg_luck": 0.10,
+    "summon_luck": 0.10,
+    "category": "boss",
+    "type": "combat",
+    "region_id": "r1_pacifica"
+  },
+  "off_haguruma": {
+    "inherits": "general_base",
+    "attack": 55,
+    "defense": 40,
+    "hp": 110,
+    "max_troops": 35,
+    "current_troops": 35,
+    "egg_luck": 0.0,
+    "summon_luck": 0.0,
+    "category": "combat",
+    "type": "combat",
+    "region_id": "r1_pacifica"
+  },
+  "off_yakihara": {
+    "inherits": "general_base",
+    "attack": 80,
+    "defense": 15,
+    "hp": 90,
+    "max_troops": 25,
+    "current_troops": 25,
+    "egg_luck": -0.10,
+    "summon_luck": -0.10,
+    "category": "combat",
+    "type": "combat",
+    "region_id": "r1_pacifica"
+  },
+  "off_neongeisha": {
+    "inherits": "general_base",
+    "attack": 35,
+    "defense": 35,
+    "hp": 80,
+    "max_troops": 20,
+    "current_troops": 20,
+    "egg_luck": 0.35,
+    "summon_luck": 0.35,
+    "category": "summon",
+    "type": "summon",
+    "region_id": "r1_pacifica"
+  },
+
+  "egg_base": {
+    "freshness": 3,
+    "uses_remaining": 3,
+    "monster_pool": "normal",
+    "super_rate_bonus": 0.0,
+    "fail_rate_modifier": 0.0
+  },
+  "normal_egg": {
+    "inherits": "egg_base"
+  },
+  "fire_egg": {
+    "inherits": "egg_base",
+    "monster_pool": "fire",
+    "super_rate_bonus": 0.05
+  },
+  "ice_egg": {
+    "inherits": "egg_base",
+    "monster_pool": "ice",
+    "super_rate_bonus": 0.05
+  },
+  "gold_egg": {
+    "inherits": "egg_base",
+    "monster_pool": "gold",
+    "freshness": 2,
+    "super_rate_bonus": 0.2
+  },
+  "dark_egg": {
+    "inherits": "egg_base",
+    "monster_pool": "dark",
+    "super_rate_bonus": 0.15,
+    "fail_rate_modifier": 0.15
+  },
+  "eggman_egg": {
+    "inherits": "egg_base",
+    "monster_pool": "eggman",
+    "freshness": 1,
+    "uses_remaining": 99,
+    "super_rate_bonus": -1.0,
+    "fail_rate_modifier": 1.0
+  },
+
+  "legion_base": {
+    "power": 10,
+    "duration": 1,
+    "aoe": false,
+    "element": "",
+    "role": "attacker",
+    "rarity": "common",
+    "region_id": ""
+  },
+
+  "item_base": {
+    "name": "",
+    "effect": ""
+  }
+}

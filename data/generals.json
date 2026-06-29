@@ -1,0 +1,96 @@
+{
+  "generals": {
+	"rio": {
+	  "id": "rio",
+	  "name_ja": "リオ",
+	  "name_en": "Rio",
+	  "category": "player",
+	  "description_ja": "皮肉屋だが文化を愛する戦術士官。各国のメシに異常に詳しい。寿司が効率化されると本気でキレる。",
+	  "description_en": "A tactical officer who's sarcastic but loves culture. Obsessively knowledgeable about food from every country. Genuinely furious when sushi gets 'optimized.'",
+	  "initial_egg": "gold_egg",
+	  "portrait": "res://assets/characters/player/rio_portrait.png",
+	  "rarity": 5,
+	  "unlock_condition": "default"
+	},
+
+	"off_kirisame": {
+	  "id": "off_kirisame",
+	  "name_ja": "キリサメ",
+	  "name_en": "Kirisame",
+	  "category": "speed",
+	  "description_ja": "情報参謀。忍者のようにデータを盗む。報告書をいつも俳句で書く。「情報は正確に。嘘はコストが高い」",
+	  "description_en": "Intelligence officer. Steals data like a ninja. Always writes reports as haiku. 'Information must be accurate. Lies are expensive.'",
+	  "initial_egg": "ice_egg",
+	  "portrait": "res://assets/characters/generals/off_kirisame_portrait.png",
+	  "rarity": 3,
+	  "unlock_condition": "region_clear_r1"
+	},
+
+	"boss_zenkai": {
+	  "id": "boss_zenkai",
+	  "name_ja": "ゼン＝カイ",
+	  "name_en": "Zen-Kai",
+	  "category": "boss",
+	  "description_ja": "パシフィカのオーバーシア。効率至上主義で無駄が嫌い。盆踊りをBPM3倍にして「これが効率化だ」と言い張る。",
+	  "description_en": "Overseer of Pacifica. Obsessed with efficiency and hates waste. Tripled the BPM of Bon Odori and insists 'This is optimization.'",
+	  "initial_egg": "fire_egg",
+	  "portrait": "res://assets/characters/bosses/boss_zenkai_portrait.png",
+	  "rarity": 5,
+	  "unlock_condition": "enemy"
+	},
+
+	"off_haguruma": {
+	  "id": "off_haguruma",
+	  "name_ja": "ハグルマ",
+	  "name_en": "Haguruma",
+	  "category": "combat",
+	  "description_ja": "ドローン将軍。千体の小型ドローンで波状攻撃を仕掛ける。ドローンに全部名前をつけている。",
+	  "description_en": "Drone general. Launches wave attacks with a thousand mini-drones. Has named every single one of them.",
+	  "initial_egg": "normal_egg",
+	  "portrait": "res://assets/characters/generals/off_haguruma_portrait.png",
+	  "rarity": 3,
+	  "unlock_condition": "enemy"
+	},
+
+	"off_yakihara": {
+	  "id": "off_yakihara",
+	  "name_ja": "ヤキハラ",
+	  "name_en": "Yakihara",
+	  "category": "combat",
+	  "description_ja": "火力特化。一帯を更地にして「再開発」と言い張る。破壊した後に「ここにタワマン建てたら効率的じゃない？」",
+	  "description_en": "Firepower specialist. Levels entire areas and calls it 'redevelopment.' After destruction: 'Wouldn't a tower condo here be more efficient?'",
+	  "initial_egg": "dark_egg",
+	  "portrait": "res://assets/characters/generals/off_yakihara_portrait.png",
+	  "rarity": 3,
+	  "unlock_condition": "enemy"
+	},
+
+	"off_neongeisha": {
+	  "id": "off_neongeisha",
+	  "name_ja": "ネオン・ゲイシャ",
+	  "name_en": "Neon Geisha",
+	  "category": "summon",
+	  "description_ja": "幻惑担当。ホログラムで惑わす。分身を出すが、全員同じポーズしかできない。",
+	  "description_en": "Illusion specialist. Bewilders with holograms. Creates clones, but they can only do one pose.",
+	  "initial_egg": "gold_egg",
+	  "portrait": "res://assets/characters/generals/off_neongeisha_portrait.png",
+	  "rarity": 3,
+	  "unlock_condition": "enemy"
+	}
+  },
+
+  "category_weights": {
+	"combat": 0.35,
+	"summon": 0.25,
+	"speed": 0.25,
+	"boss": 0.15
+  },
+
+  "category_members": {
+	"player": ["rio"],
+	"speed": ["off_kirisame"],
+	"combat": ["off_haguruma", "off_yakihara"],
+	"summon": ["off_neongeisha"],
+	"boss": ["boss_zenkai"]
+  }
+}

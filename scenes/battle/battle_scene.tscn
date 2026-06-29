@@ -1,0 +1,145 @@
+[gd_scene format=3 uid="uid://dv8k2nx5qy6hm"]
+
+[ext_resource type="Script" uid="uid://mhv8u4voe4u0" path="res://scenes/battle/battle_scene.gd" id="1_battle"]
+[ext_resource type="PackedScene" path="res://scenes/battle/command_ui.tscn" id="2_cmdui"]
+[ext_resource type="PackedScene" path="res://scenes/battle/mode_select_ui.tscn" id="3_modeui"]
+[ext_resource type="Script" uid="uid://c4y4kkfrleb4g" path="res://scripts/ai/general_ai_brain.gd" id="4_aibrain"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_bg"]
+size = Vector2(1280, 720)
+
+[node name="BattleScene" type="Node2D" unique_id=315426854]
+script = ExtResource("1_battle")
+
+[node name="Background" type="TextureRect" parent="." unique_id=310999655]
+offset_right = 1280.0
+offset_bottom = 720.0
+texture = SubResource("PlaceholderTexture2D_bg")
+
+[node name="BattleField" type="Node2D" parent="." unique_id=949363540]
+position = Vector2(0, 360)
+
+[node name="AllySpawnPoint" type="Marker2D" parent="BattleField" unique_id=1835963149]
+position = Vector2(200, 0)
+
+[node name="EnemySpawnPoint" type="Marker2D" parent="BattleField" unique_id=2059555653]
+position = Vector2(1080, 0)
+
+[node name="Units" type="Node2D" parent="BattleField" unique_id=1153301794]
+
+[node name="Monsters" type="Node2D" parent="BattleField" unique_id=502142984]
+
+[node name="AllyAI" type="Node" parent="." unique_id=582977738]
+script = ExtResource("4_aibrain")
+aggression = 0.6
+
+[node name="EnemyAI" type="Node" parent="." unique_id=1086725127]
+script = ExtResource("4_aibrain")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=605924965]
+
+[node name="AllyStatus" type="Control" parent="UI" unique_id=1847652051]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 220.0
+offset_bottom = 100.0
+
+[node name="NameLabel" type="Label" parent="UI/AllyStatus" unique_id=454477885]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 23.0
+text = "Hero"
+
+[node name="HPBar" type="ProgressBar" parent="UI/AllyStatus" unique_id=1904104671]
+layout_mode = 0
+offset_top = 25.0
+offset_right = 200.0
+offset_bottom = 50.0
+value = 100.0
+
+[node name="TroopLabel" type="Label" parent="UI/AllyStatus" unique_id=292249455]
+layout_mode = 0
+offset_top = 52.0
+offset_right = 200.0
+offset_bottom = 75.0
+text = "Troops: 30/30"
+
+[node name="EnemyStatus" type="Control" parent="UI" unique_id=2041735569]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 1060.0
+offset_top = 20.0
+offset_right = 1260.0
+offset_bottom = 100.0
+
+[node name="NameLabel" type="Label" parent="UI/EnemyStatus" unique_id=1168197422]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 23.0
+text = "Enemy"
+horizontal_alignment = 2
+
+[node name="HPBar" type="ProgressBar" parent="UI/EnemyStatus" unique_id=1346379667]
+layout_mode = 0
+offset_top = 25.0
+offset_right = 200.0
+offset_bottom = 50.0
+value = 100.0
+
+[node name="TroopLabel" type="Label" parent="UI/EnemyStatus" unique_id=393802144]
+layout_mode = 0
+offset_top = 52.0
+offset_right = 200.0
+offset_bottom = 75.0
+text = "Troops: 30/30"
+horizontal_alignment = 2
+
+[node name="MonsterStatus" type="Control" parent="UI" unique_id=1850215678]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_left = 540.0
+offset_top = 20.0
+offset_right = 740.0
+offset_bottom = 100.0
+
+[node name="NameLabel" type="Label" parent="UI/MonsterStatus" unique_id=389633914]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 23.0
+text = "Monster"
+horizontal_alignment = 1
+
+[node name="HPBar" type="ProgressBar" parent="UI/MonsterStatus" unique_id=283447146]
+layout_mode = 0
+offset_top = 25.0
+offset_right = 200.0
+offset_bottom = 50.0
+value = 100.0
+
+[node name="MashIndicator" type="ProgressBar" parent="UI" unique_id=421393915]
+offset_left = 490.0
+offset_top = 660.0
+offset_right = 790.0
+offset_bottom = 685.0
+
+[node name="MashLabel" type="Label" parent="UI" unique_id=731553923]
+offset_left = 490.0
+offset_top = 635.0
+offset_right = 790.0
+offset_bottom = 658.0
+text = "MASH [Space]! / [E] Egg"
+horizontal_alignment = 1
+
+[node name="BattleLog" type="Label" parent="UI" unique_id=73252283]
+offset_left = 20.0
+offset_top = 600.0
+offset_right = 1260.0
+offset_bottom = 630.0
+horizontal_alignment = 1
+
+[node name="CommandUI" parent="UI" unique_id=1448415296 instance=ExtResource("2_cmdui")]
+
+[node name="ModeSelectUI" parent="UI" unique_id=909434833 instance=ExtResource("3_modeui")]
